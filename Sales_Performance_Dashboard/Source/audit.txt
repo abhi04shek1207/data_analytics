@@ -1,0 +1,5 @@
+CSV rows 9800 | pandas 9800 | SQLite joined 9800
+CSV USD 2261536.7827 | joined USD 2261536.7827 | variance 0%
+Missing postal codes 11 | repeated IDs 0 | rejected 0
+All monthly, regional and product group sums match. Four injected defect checks passed.
+Oracle and Power BI pending independent execution.

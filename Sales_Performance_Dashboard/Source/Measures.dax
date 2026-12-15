@@ -1,0 +1,13 @@
+Sales = DIVIDE(SUM(Retail[amount4]),10000)
+
+Orders = DISTINCTCOUNT(Retail[order_id])
+
+Customers = DISTINCTCOUNT(Retail[customer_id])
+
+Average order = DIVIDE([Sales],[Orders])
+
+Lines = COUNTROWS(Retail)
+
+Variance = DIVIDE([Sales]-2261536.7827,2261536.7827)
+
+Top sales = IF(CONTAINS(TOPN(10,ALLSELECTED(Retail[product_name]),[Sales],DESC,Retail[product_name],ASC),Retail[product_name],SELECTEDVALUE(Retail[product_name])),[Sales])
